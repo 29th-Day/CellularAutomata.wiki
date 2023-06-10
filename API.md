@@ -1,3 +1,9 @@
+## Structures
+
+### State
+
+### Kernel
+
 ## API Functions
 
 ### CellularAutomata::IntiRandom()
