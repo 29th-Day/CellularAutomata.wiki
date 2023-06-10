@@ -8,7 +8,7 @@
 
 ### Kernel
 
-## API Functions
+## Functions
 
 ### CellularAutomata::IntiRandom()
 
