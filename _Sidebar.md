@@ -1,0 +1,15 @@
+Custom Sidebar
+
+- [[Installation]]
+- [[Getting started?]]
+- [[States]]
+  - [[Class]]
+  - [[Functions]]
+- [[Kernels]]
+  - [[Class]]
+  - [[Functions]]
+- [[Activations]]
+- [[Epoch]]
+- [[Misc]]
+  - [[Tests]]
+  - [[Benchmarks]]
